@@ -1,0 +1,386 @@
+:root
+{
+    --primary:rgb(243, 239, 239);
+    --secondry:rgb(1, 1, 26);
+    --thirdry:rgb(5, 5, 146);
+    --tertiary:rgb(43, 41, 41);
+}
+    *
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body
+{
+    width: 100vw;
+}
+.container
+{
+    height: 100%;
+    width: 600px;
+    display: flex;
+    flex-wrap: wrap;
+}
+section
+{
+    width: 100%;
+    gap: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+.navbar
+{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    background-color: var(--secondry);
+}
+.menus
+{
+    width: 50px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.menus >a
+{
+    font-family: 'lexend deca';
+    font-size: 15px;
+    text-decoration: none;
+    color: var(--thirdry);
+    font-weight: 500;
+    word-spacing: 30px;
+}
+.menus >a:hover
+{
+    color: var(--primary);
+    font-family: 'inter';
+    font-size: 20px;
+    font-weight:800;
+    cursor: pointer;
+}
+.container  i
+{
+    color: var(--primary);
+    text-align: center;
+    font-family: 'lexend deca';
+    font-size: 20px;
+    font-weight: 500;
+    word-spacing: 10px;
+    padding: 30px;
+}
+.interaction
+{
+    height: 100px;
+    width: 200px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: .1rem;
+    gap: 30px;
+}
+.interaction >button:first-child 
+{
+    color:var(--primary);
+    text-decoration: none;
+    background-color: var(--secondry);
+    height: 40px;
+    width: 80px;
+    border-radius: 10px;
+    text-align: center;
+    
+}
+.interaction >button:first-child >a
+{
+    font-size: 20px;
+    font-family: 'inter';
+    font-weight: 400;
+    color: var(--primary);
+    text-decoration: none;
+}
+.interaction >button:last-child 
+{
+    color:var(--primary);
+    text-decoration: none;
+    background-color: var(--secondry);
+    height: 40px;
+    width: 80px;
+    border-radius: 10px;
+    text-align: center;
+}
+.interaction >button:last-child >a
+{
+   font-size: 20px;
+    font-family: 'inter';
+    font-weight: 400;
+    color: var(--primary);
+    text-decoration: none;
+}
+.interaction >button:hover
+{
+    background-color: var(--thirdry);
+}
+.interaction >button >a:hover
+{
+    font-family: 'inter';
+    font-size: 20px;
+    font-weight:800;
+    cursor: pointer;
+}
+.search-box
+{
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+}
+.search-box h1
+{
+    color: var(--thirdry);
+    font-weight: 900;
+    font-family: 'red hat display';
+    font-size: 45px;
+}
+.search-box label
+{
+    color: var(--secondry);
+    font-weight: 500;
+    font-family: 'red hat display';
+    font-size: 20px;
+    width: 100px;
+    height: 30px;
+    margin: 5px;
+}
+.search-box input
+{
+    height: 30px;
+    width: 150px;
+}
+.section-container
+{
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+}
+.section-container a
+{
+    text-decoration: none;
+    font-size: 20px;
+    font-family: 'inter';
+    font-weight: 400;
+    color: var(--secondry);
+}
+.section-container a:hover
+{
+    font-size: 18px;
+    font-family: 'inter';
+    font-weight: 400;
+    color: var(--thirdry);
+}
+.products-container
+{
+    width: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color:var(--primary);
+    gap: 30px;
+}
+.selection
+{
+    margin: 30px;
+    word-spacing: 10px;
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+}
+.selection h2
+{
+    color: var(--secondry);
+    text-align: center;
+    font-size: 50px;
+    font-family: 'lexend deca';
+    font-weight: 800;
+}
+.selection span
+{
+    font-family: 'outfit';
+    font-size: 30px;
+}
+.product
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    height: 300px;
+    width: 300px;
+    border-radius: 30px;
+    gap: 30px;
+    background-color: var(--primary);
+}
+.image-container
+{
+    height: 170px;
+    width: 250px;
+}
+.image-container >img
+{
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+}
+.text-container
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.text-container strong
+{
+   font-size: 20px;
+    font-family: 'inter';
+    font-weight: 400;
+    color: var(--secondry);
+}
+.text-container strong:hover
+{
+    font-size: 18px;
+    font-family: 'inter';
+    font-weight: 400;
+    color: var(--thirdry);
+}
+.text-container span
+{
+    color: var(--secondry);
+    width: 250px;
+}
+.text-container button
+{
+    height: 20px;
+    width: 250px;
+    background-color:var(--secondry) ;
+    border-radius: 10px;
+}
+.text-container button:hover
+{
+    background-color: var(--primary) ;
+}
+.text-container button a
+{
+     font-size: 15px;
+    font-family: 'inter';
+    font-weight: 400;
+    color: var(--primary);
+    text-decoration: none;
+}
+.text-container button a:hover
+{
+    color: var(--thirdry);
+}
+.footer
+{
+    height: 200px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: var(--tertiary);
+}
+.footer p
+{
+    margin-top: 170px;
+    letter-spacing: 5px;
+    word-spacing: 10px;
+    color: var(--primary);
+    font-family: 'lexend deca';
+    font-weight: 500;
+    font-size: 15px;
+
+}
+.menus-container
+{
+    height: 100px;
+}
+.menus-container >a
+{
+    color: var(--thirdry);
+    font-family: 'lexend deca';
+    font-weight: 300;
+    font-size: 10px;
+    display: flex;
+    justify-content: flex-start;
+    line-height: 10px;
+    padding: 10px;
+    text-decoration: none;
+}
+.menus-container >a:hover
+{
+    color: var(--primary);
+    font-family: 'inter';
+    font-size: 10px;
+    font-weight:800;
+    cursor: pointer;
+    padding: 10px;
+}
+.icons-container
+{
+    height: 20px;
+    padding-left: 15.3rem;
+    gap: 30px;
+    display: flex;
+    flex-direction: column;
+}
+.icons-container a
+{
+    text-decoration: none;
+}
+@media screen and (min-width:1024px)
+{
+    .container
+    {
+        width:100%;
+        height: 100vh;
+        display: flex;
+    }
+    .navbar
+    {
+        width: 100%;
+        gap: 30px;
+        position: fixed;
+    }
+    .menus 
+    {
+        width: 300px;
+        display: flex;
+        gap: 20px;
+        padding:20px;
+    }
+    .interaction
+    {
+        display: flex;
+        margin-left: 20rem;
+    }
+    .section-container
+    {
+        position: fixed;
+        margin-top: 15px;
+    }
+    .products-container
+    {
+        width:100%;
+        display: flex;
+        flex-wrap: nowrap;
+        background-color:var(--primary);
+        gap: 30px;
+        padding: 30px;
+    }
+    .product
+    {
+        height: 300px;
+        width: 300px;
+        border-radius: 30px;
+        background-color: var(--primary);
+        display: flex;
+    }
+}

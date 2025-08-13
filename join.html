@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel=" icon" href="images/favicon-32x32.png" type="image/x-icon">
+        <title>Single webpage</title>
+        <link rel="stylesheet" href="styles/join.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&family=Outfit:wght@100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Young+Serif&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container">
+            <div class="form-container">
+                <h1>Join us now</h1>
+                <form action="">
+                    <label for="username">Username:</label>
+                    <input type="text" placeholder="Enter your username">
+                    <label for="Email">Email</label>
+                    <input type="text" placeholder="Enter your Email">
+                    <label for="password">Password</label>
+                    <input type="password" placeholder="Enter password" value="" id="myInput">
+                    <input type="checkbox" onclick="myFunction()" id="">
+                    <label for="password">Password</label>
+                    <input type="password" placeholder="confirm your password" value="" id="myInput">
+                    <input type="checkbox" onclick="myFunction()" id="">
+                    <button><a href="">Submit</a></button>
+                </form>
+            </div>
+     </div>
+     <script>
+        function myFunction()
+        {
+            var pin=document.getElementById("myInput")
+            if (pin.type==="password")
+        {
+            pin.type="text";
+        }
+        else
+        {
+            pin.type ="password"
+        }
+        }
+     </script>
+    </body>
+</html>

@@ -1,0 +1,100 @@
+:root
+{
+    --primary:rgb(248, 242, 242);
+    --secondry:rgb(7, 7, 119);
+}
+
+*
+{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body
+{
+    background-color: var(--primary);
+    height: 100vh;
+    width: 100vw;
+}
+.container
+{
+    height: 100vh;
+    width: 100vw;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form-container
+{
+    height: 500px;
+    width: 300px;
+    border: 5px solid var(--primary);
+    background-color: var(--primary);
+    padding: 10px;
+    border-radius: 30px;
+    box-shadow: 10px 10px 10px 10px;
+}
+.form-container h1
+{
+    font-family: 'outfit';
+    font-size: 30px;
+    text-align: center;
+}
+.form-container label
+{
+    font-family: 'lexend deca';
+    font-size: 20px;
+}
+.form-container input
+{
+    width: 200px;
+    height: 30px;
+}
+.form-container button
+{
+    height: 40px;
+    width: 100%;
+    background-color: var(--secondry);
+    border-radius: 30px;
+} 
+.form-container button:hover
+{
+    background-color: var(--primary);
+}
+.form-container button a
+{
+    color: var(--primary);
+    text-decoration: none;
+    font-family: 'inter';
+    font-size: 30px;
+}
+.form-container button a:hover
+{
+    color: var(--secondry);
+    background-color: wheat;
+}
+/* responsive design */
+@media screen and (min-width:768px)
+{
+    .form-container
+    {
+        display: flex;
+        flex-direction:column;
+        gap: 30px;
+    }
+    .form-container h1
+    {
+        font-family: 'outfit';
+        font-size: 40px;
+        text-align: center;
+        margin: 10px;
+    }
+    .form-container label
+    {
+        font-family: 'lexend deca';
+        font-size: 30px;
+    }
+   
+
+}
